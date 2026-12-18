@@ -40,3 +40,23 @@ table, td, th, p, h1, h2, h3, label, span, div {
 h1 {
   color: #059669 !important;
 }
+/* === PHONE FIX === */
+/* 1. Make typing clear black on white */
+input, textarea, select {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+/* 2. Make placeholder visible but not too faint */
+input::placeholder,
+textarea::placeholder {
+  color: #6b7280 !important;
+  opacity: 1 !important;
+}
+/* 3. fix database table - black text on white */
+table, td, th {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
